@@ -7,14 +7,14 @@ dist
 
 # env
 .env
-.env.dev
-.env.prod
-.env.test
+.env.*
+!.env.example
 
 # firebase
 .firebase
-.firebaserc
 .firebase.json
+firebase-debug.log
+firestore-debug.log
 
 # logs
 logs
